@@ -2,7 +2,10 @@
 
 ## Demo
 
-[Watch Demo Video](./assets/demo.mov)
+
+https://github.com/user-attachments/assets/5e63b8ca-ed36-4faa-8dcc-cd6c83f85941
+
+
 
 ## Problem
 
