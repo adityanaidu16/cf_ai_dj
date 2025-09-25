@@ -40,8 +40,8 @@ Built on Cloudflare's edge platform:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/adityanaidu16/ai-dj.git
-cd ai-dj
+git clone https://github.com/adityanaidu16/cf_ai_dj.git
+cd cf_ai_dj
 ```
 
 2. Install dependencies:
